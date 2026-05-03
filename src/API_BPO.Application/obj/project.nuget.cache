@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "UtIygcGNdkw=",
+  "success": true,
+  "projectFilePath": "G:\\REPOSITORIO PRUEBAS CODIGO\\PROYECTOS MICROSOFT\\API_nuevo_actualizado\\src\\API_BPO.Application\\API_BPO.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Tito\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\Tito\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.7\\microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512",
+    "C:\\Users\\Tito\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.7\\microsoft.extensions.logging.abstractions.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
