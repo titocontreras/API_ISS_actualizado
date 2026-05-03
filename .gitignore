@@ -1,0 +1,73 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# .NET
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.ncrunchproject
+*.ncrunchsolution
+*.ncrunchoptions
+*.ncrunchworkspace
+
+# Visual Studio
+.vs/
+*.rsuser
+*.vspx
+*.vssscc
+*.vspscc
+*.sap
+TestResult.xml
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# MSTest
+TestResults/
+
+# ASP.NET
+wwwroot/
+App_Data/
+
+# Publish output
+publish/
+PublishProfiles/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / secrets
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Docker
+docker-compose.override.yml
